@@ -109,6 +109,7 @@ The **Model Context Protocol (MCP)** is a standardized way to let AI agents (lik
 | Name     | Description  |
 |---|---|
 | **Axiom** | Allows LLMs to query and analyze logs, traces, and event data using natural language. |
+| **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** | Measures an existing AI response and reports the provenance and availability of its signals to the MCP client. |
 
 ---
 
